@@ -16,4 +16,4 @@
 
 Independent projects. Each repository documents its own dependencies, maturity and license.
 
-[Profil et autres projets](https://github.com/ThomasValbret) · Les liens ci-dessus mènent aux dépôts d’origine.
+[Guide des forks et des contributions](https://github.com/nimWorld/.github/blob/main/GUIDE.md) · [Profil et autres projets](https://github.com/ThomasValbret) · Les liens ci-dessus mènent aux dépôts d’origine.
