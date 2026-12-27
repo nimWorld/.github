@@ -6,6 +6,9 @@
 | [ThomasValbret/nimML](https://github.com/ThomasValbret/nimML) | [nimWorld/nimML](https://github.com/nimWorld/nimML) |
 | [ThomasValbret/nimfactory](https://github.com/ThomasValbret/nimfactory) | [nimWorld/nimfactory](https://github.com/nimWorld/nimfactory) |
 | [ThomasValbret/Omnitest](https://github.com/ThomasValbret/Omnitest) | [nimWorld/Omnitest](https://github.com/nimWorld/Omnitest) |
+| [ThomasValbret/nimgraph](https://github.com/ThomasValbret/nimgraph) | [nimWorld/nimgraph](https://github.com/nimWorld/nimgraph) |
+
+[Comparer les branches sans modifier le code](https://github.com/ForgeandCraps/.github/blob/main/BRANCHES.md)
 
 Un fork conserve un instantané. Vérifier la branche de départ dans la demande de fusion d’origine. Pour `main`, utiliser **Sync fork → Update branch** si GitHub propose une avance simple. En cas de divergence, conserver les deux historiques et examiner les écarts.
 

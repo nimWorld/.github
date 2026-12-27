@@ -5,7 +5,7 @@
 **How much of an AI development stack can run in native Nim?** Start with a tensor operation, give an agent a tool, or run a whole project against acceptance tests.
 
 **Public forks in this organization**  
-[NimAgentLibrary](https://github.com/nimWorld/NimAgentLibrary) · [nimML](https://github.com/nimWorld/nimML) · [nimfactory](https://github.com/nimWorld/nimfactory) · [Omnitest](https://github.com/nimWorld/Omnitest)
+[NimAgentLibrary](https://github.com/nimWorld/NimAgentLibrary) · [nimML](https://github.com/nimWorld/nimML) · [nimfactory](https://github.com/nimWorld/nimfactory) · [Omnitest](https://github.com/nimWorld/Omnitest) · [nimgraph](https://github.com/nimWorld/nimgraph)
 
 | I want to… | Start here | First thing to inspect |
 | --- | --- | --- |
