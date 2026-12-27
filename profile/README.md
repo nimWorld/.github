@@ -4,19 +4,24 @@
 
 **How much of an AI development stack can run in native Nim?** Start with a tensor operation, give an agent a tool, or run a whole project against acceptance tests.
 
-**Public forks in this organization**  
-[NimAgentLibrary](https://github.com/nimWorld/NimAgentLibrary) · [nimML](https://github.com/nimWorld/nimML) · [nimfactory](https://github.com/nimWorld/nimfactory) · [Omnitest](https://github.com/nimWorld/Omnitest) · [nimgraph](https://github.com/nimWorld/nimgraph)
+## Agents and machine learning
 
-| I want to… | Start here | First thing to inspect |
+| [![NimAgent](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/nimagent.webp)](https://github.com/nimWorld/NimAgentLibrary) | [![NimML](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/nimml.webp)](https://github.com/nimWorld/nimML) |
+| --- | --- |
+| **[NimAgent](https://github.com/nimWorld/NimAgentLibrary)** | **[NimML](https://github.com/nimWorld/nimML)** |
+| Choose the tools an agent can use and set permissions. | Train a model and profile CPU operations. |
+
+## Building and testing software
+
+| [![nimgraph](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/images/nimgraph.webp)](https://github.com/nimWorld/nimgraph) | [![NimFactory](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/images/nimfactory.webp)](https://github.com/nimWorld/nimfactory) | [![Omnitest](https://raw.githubusercontent.com/ThomasValbret/ThomasValbret/main/images/Omnitest.webp)](https://github.com/nimWorld/Omnitest) |
 | --- | --- | --- |
-| Train a model on CPU | [NimML](https://github.com/ThomasValbret/nimML) | Tensor operations and training examples |
-| Give an agent a tool | [NimAgent](https://github.com/ThomasValbret/NimAgentLibrary) | [SDK capabilities](https://github.com/ThomasValbret/NimAgentLibrary/blob/main/docs/sdk_capabilities.md) |
-| Coordinate several agents | [nimgraph](https://github.com/ThomasValbret/nimgraph) | [Graph specification](https://github.com/ThomasValbret/nimgraph/blob/main/docs/SPEC.md) |
-| Build from a written brief | [NimFactory](https://github.com/ThomasValbret/nimfactory) | How the builder checks acceptance criteria |
-| Repeat a test campaign | [Omnitest](https://github.com/ThomasValbret/Omnitest) | Test cards and interrupted runs |
+| **[nimgraph](https://github.com/nimWorld/nimgraph)** | **[NimFactory](https://github.com/nimWorld/nimfactory)** | **[Omnitest](https://github.com/nimWorld/Omnitest)** |
+| Coordinate agents in the terminal. | Turn a brief into a build and check its acceptance criteria. | Repeat a test campaign or resume an interrupted run. |
 
-**One useful experiment.** Give an agent a small failing test. Save the original failure, the patch and the result of rerunning the same test. Can another developer reproduce the fix from those three pieces alone?
+### Where to begin
 
-Independent projects. Each repository documents its own dependencies, maturity and license.
+The cards open public working forks. For the original repositories and contribution workflow, see the [project directory](https://github.com/nimWorld/.github/blob/main/GUIDE.md). Each project documents its own dependencies and license.
 
-[Guide des forks et des contributions](https://github.com/nimWorld/.github/blob/main/GUIDE.md) · [Profil et autres projets](https://github.com/ThomasValbret) · The table links to upstream repositories.
+[SDK capabilities](https://github.com/ThomasValbret/NimAgentLibrary/blob/main/docs/sdk_capabilities.md) · [Graph specification](https://github.com/ThomasValbret/nimgraph/blob/main/docs/SPEC.md) · [Test results](https://github.com/ThomasValbret/Omnitest/tree/results)
+
+[ThomasValbret](https://github.com/ThomasValbret) · [Forge & Craps](https://github.com/ForgeandCraps)
